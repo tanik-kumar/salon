@@ -1,0 +1,21 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#17191D"/>
+  <rect x="78" y="78" width="1044" height="1344" rx="50" fill="url(#paint0_linear)"/>
+  <rect x="200" y="218" width="800" height="1028" rx="42" fill="#242832"/>
+  <circle cx="870" cy="368" r="128" fill="#D3B37B" fill-opacity="0.2"/>
+  <path d="M334 384C334 353.072 359.072 328 390 328H582C612.928 328 638 353.072 638 384V1036H390C359.072 1036 334 1010.93 334 980V384Z" fill="#FBF7F1" fill-opacity="0.14"/>
+  <path d="M674 384C674 353.072 699.072 328 730 328H810C840.928 328 866 353.072 866 384V980C866 1010.93 840.928 1036 810 1036H674V384Z" fill="#111216"/>
+  <path d="M734 448 792 506" stroke="#E7D6B2" stroke-width="18" stroke-linecap="round"/>
+  <path d="m792 448-58 58" stroke="#E7D6B2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M742 664H810" stroke="#E7D6B2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M742 740H810" stroke="#E7D6B2" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="486" cy="590" r="104" fill="#F7EEDF" fill-opacity="0.62"/>
+  <text x="146" y="1236" fill="#F8F4EC" font-family="Georgia, serif" font-size="74" letter-spacing="-2">Precision Grooming</text>
+  <text x="146" y="1302" fill="#D2C3A6" font-family="Arial, sans-serif" font-size="26" letter-spacing="5">BARBERING PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="136" y1="78" x2="1028" y2="1422" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#252932"/>
+      <stop offset="1" stop-color="#121417"/>
+    </linearGradient>
+  </defs>
+</svg>

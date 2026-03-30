@@ -1,0 +1,22 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#F1ECE2"/>
+  <rect x="82" y="82" width="1036" height="1336" rx="48" fill="url(#paint0_linear)"/>
+  <circle cx="906" cy="286" r="132" fill="#B88D4D" fill-opacity="0.14"/>
+  <circle cx="300" cy="1128" r="182" fill="#FFFFFF" fill-opacity="0.26"/>
+  <rect x="232" y="258" width="736" height="780" rx="40" fill="#FFFFFF" fill-opacity="0.46"/>
+  <rect x="286" y="334" width="628" height="248" rx="28" fill="#201E1C"/>
+  <rect x="286" y="622" width="288" height="310" rx="28" fill="#DCCCAF"/>
+  <rect x="626" y="622" width="288" height="310" rx="28" fill="#1D2025"/>
+  <circle cx="430" cy="780" r="74" fill="#FEFCF8" fill-opacity="0.68"/>
+  <path d="M712 724H818" stroke="#EEDBB6" stroke-width="18" stroke-linecap="round"/>
+  <path d="M712 782H838" stroke="#EEDBB6" stroke-width="18" stroke-linecap="round"/>
+  <path d="M712 840H786" stroke="#EEDBB6" stroke-width="18" stroke-linecap="round"/>
+  <text x="144" y="1220" fill="#241F18" font-family="Georgia, serif" font-size="74" letter-spacing="-2">Scalp Ritual</text>
+  <text x="144" y="1286" fill="#8A7450" font-family="Arial, sans-serif" font-size="26" letter-spacing="5">TREATMENT PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="122" y1="82" x2="1046" y2="1418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F3EC"/>
+      <stop offset="1" stop-color="#E8DEC7"/>
+    </linearGradient>
+  </defs>
+</svg>

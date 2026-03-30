@@ -1,0 +1,50 @@
+{
+  "name": "aura-unisex-salon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Premium unisex salon website built with Next.js, TypeScript, Tailwind CSS, and a production-ready mock appointment booking flow.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanik-kumar/salon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tanik-kumar/salon/issues"
+  },
+  "homepage": "https://github.com/tanik-kumar/salon#readme",
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "salon-website",
+    "appointment-booking",
+    "frontend",
+    "seo"
+  ],
+  "packageManager": "npm@10.9.2",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

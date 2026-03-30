@@ -1,0 +1,19 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#EFE6D9"/>
+  <rect x="88" y="88" width="1024" height="1324" rx="44" fill="url(#paint0_linear)"/>
+  <rect x="208" y="220" width="784" height="1020" rx="40" fill="#FFFDF9" fill-opacity="0.52"/>
+  <circle cx="856" cy="332" r="112" fill="#C9A56C" fill-opacity="0.18"/>
+  <path d="M308 850C308 788.144 358.144 738 420 738H780C841.856 738 892 788.144 892 850V942H308V850Z" fill="#D8C6AA"/>
+  <rect x="364" y="458" width="472" height="198" rx="32" fill="#F4E9D6"/>
+  <path d="M444 556C444 496.353 492.353 448 552 448H648C707.647 448 756 496.353 756 556V556H444V556Z" fill="#FAF7F1"/>
+  <path d="M470 986H730" stroke="#A78A59" stroke-width="18" stroke-linecap="round"/>
+  <path d="M422 1060H778" stroke="#A78A59" stroke-width="18" stroke-linecap="round"/>
+  <text x="152" y="1230" fill="#2D251A" font-family="Georgia, serif" font-size="74" letter-spacing="-2">Skin Prep Lounge</text>
+  <text x="152" y="1296" fill="#977E59" font-family="Arial, sans-serif" font-size="26" letter-spacing="5">FACIAL PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="128" y1="88" x2="1058" y2="1412" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F3EA"/>
+      <stop offset="1" stop-color="#E5D6BD"/>
+    </linearGradient>
+  </defs>
+</svg>

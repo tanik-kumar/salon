@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a defect or regression in the salon project
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the bug clearly.
+      placeholder: The booking summary stops updating after changing the selected date.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide a short set of steps.
+      placeholder: |
+        1. Open the booking page
+        2. Select a service
+        3. Change the date
+        4. Observe the broken behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: The slot summary should update to reflect the new date and slot.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser, OS, screen size, branch, or deployment URL
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      placeholder: Logs, screenshots, suspected files, or related links
